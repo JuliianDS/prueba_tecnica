@@ -21,10 +21,12 @@
 
 /* Tarjetas con superficie y radio de 24px */
 .card {
-  
-  --bs-card-bg: var(--color-surface);
-  --bs-card-color: var(--color-text);
-  --bs-card-border-radius: var(--radius-card);
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  background-color: transparent;   
+  color: var(--color-text);
+  border-radius: var(--radius-card);
 }
 .shadown-bg {
   background-size: 50% 470px;
@@ -42,7 +44,7 @@
     
 }
 /* =========================================
- contenedor y titulos
+ contenedor contenido y titulos
    ========================================= */
 .contenedor {
   max-width: 1140px;
@@ -53,7 +55,25 @@
   gap: 3.5rem;
   color: var(--color-text);
 }
-
+.parrafos{
+  color: var(--color-text);
+}
+.img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-card);
+  object-fit: cover;
+}
+.boton{
+  padding: 0.5rem;
+  height: 3rem;
+  
+  border: var(--color-accent);
+  background-color: var(--color-accent);
+  border-radius: 15px;
+  color: black;
+}
 
 /* =========================================
   navbar
@@ -105,7 +125,8 @@
 /* =========================================
     hero
    ========================================= */
-.form-control{
+
+   .form-control{
     border-color: var(--color-accent);
     padding: 0;    
 }
@@ -126,7 +147,9 @@ h1{
 /* =========================================
     nosotros
    ========================================= */
-
+#nosotros{
+  margin-top: 5rem;
+}
 .section-title {
   display: inline-block;
   padding: 0.3rem 0.9rem;
@@ -149,6 +172,9 @@ h1{
 /* =========================================
    services
    ========================================= */
+#servicios{
+  margin-top: 5rem;
+}
 .icon-circle {
   width: 3rem;
   height: 3rem;
