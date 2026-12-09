@@ -1,0 +1,161 @@
+:root {
+  /* =========================================
+     
+     ========================================= */
+  --color-bg: #0D121C;
+  --color-surface: #1C2333;
+  --color-footer: #1E293B;
+  --color-accent: #D6F98A;
+  --color-text: #FFFFFF;
+  --color-muted: #8A93A6;
+  --color-on-accent: #0D121C;
+  --color-error: #FF6B6B;
+
+  
+  --radius-card: 24px;
+}
+ 
+.badge {
+  border-radius: var(--radius-pill);
+}
+
+/* Tarjetas con superficie y radio de 24px */
+.card {
+  
+  --bs-card-bg: var(--color-surface);
+  --bs-card-color: var(--color-text);
+  --bs-card-border-radius: var(--radius-card);
+}
+.shadown-bg {
+  background-size: 50% 470px;
+  background-repeat: no-repeat;
+  background-color: var(--color-bg);
+  background-image:
+    radial-gradient(circle at 30% 18%, rgba(145, 255, 71, 0.116), transparent 70%),
+    repeating-linear-gradient(
+      60deg,
+      rgba(124, 168, 73, 0.075) 0px,
+      rgba(16, 219, 33, 0.144) 1px,
+      transparent 1px,
+      transparent 60px
+    );  
+    
+}
+/* =========================================
+ contenedor y titulos
+   ========================================= */
+.contenedor {
+  max-width: 1140px;
+  padding: 0 5rem ;
+  align-items: center;
+  justify-content: center;
+  justify-content: space-between;
+  gap: 3.5rem;
+  color: var(--color-text);
+}
+
+
+/* =========================================
+  navbar
+   ========================================= */
+.contenedor_navbar {
+  width: 100%;
+  max-width: 1140px;
+  margin-inline: auto;
+  padding: 0.75rem 5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3.5rem;
+}
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.navbar-links a {
+  color: var(--color-text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navbar-links a:hover,
+.navbar-links a:focus-visible {
+  color: var(--color-accent);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+@media (max-width: 768px) {
+  .contenedor_navbar {
+    padding: 0.75rem 1.25rem;
+    gap: 1rem;
+  }
+
+  .navbar-links {
+    gap: 0.75rem;
+  }
+}
+
+/* =========================================
+    hero
+   ========================================= */
+.form-control{
+    border-color: var(--color-accent);
+    padding: 0;    
+}
+.hero-input{
+  color: var(--color-text);
+    border-radius: 30% 30% 30% 30%;
+    background-color: transparent;
+    border: none;
+}
+.hero-input:focus{
+    border-color: transparent;
+    border: none;
+    
+}
+h1{
+    font-size: 4rem;
+}
+/* =========================================
+    nosotros
+   ========================================= */
+
+.section-title {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  border-radius: var(--radius-pill);
+  background-color: rgba(255, 179, 71, 0.14);
+  color: var(--color-accent);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.modo-grid {
+  max-width: 1140px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 3.5rem;
+}
+/* =========================================
+   services
+   ========================================= */
+.icon-circle {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  color: var(--color-on-accent);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
